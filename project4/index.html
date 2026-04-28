@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+<div class="bg-blue w-[1100px] h-[600px] rounded-3xl shadow-lg flex overflow-hidden">
+
+  <!-- Sidebar -->
+  <div class="w-20 bg-gray-50 flex flex-col items-center py-6 space-y-6">
+    <div class="bg-red-400 p-3 rounded-xl text-white">📋</div>
+    <div class="w-4 h-4 bg-gray-300 rounded"></div>
+    <div class="w-4 h-4 bg-gray-300 rounded"></div>
+    <div class="w-4 h-4 bg-gray-300 rounded"></div>
+    <div class="w-4 h-4 bg-gray-300 rounded"></div>
+  </div>
+
+  <!-- Main -->
+  <div class="flex-1 p-6">
+
+    <!-- Top Navigation -->
+    <div class="flex justify-between items-center mb-6">
+      <div class="space-x-6 text-gray-400 text-sm">
+        <span>HOME</span>
+        <span>FCLS</span>
+        <span>FUNT</span>
+        <span>LONS</span>
+        <span>LECTOB</span>
+      </div>
+
+      <div class="flex items-center space-x-3">
+        <div class="bg-black text-white px-4 py-1 rounded-full">☰</div>
+        <div class="bg-red-400 text-white w-8 h-8 flex items-center justify-center rounded-full">✕</div>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="grid grid-cols-3 gap-6 mb-6">
+
+      <div class="col-span-2 bg-gray-100 p-6 rounded-2xl relative">
+        <h1 class="text-2xl font-semibold leading-snug">
+          Building a Modern ToDo List Application with Rust, Leptos, and Tailwind CSS 4.0
+        </h1>
+
+        <div class="absolute right-0 bottom-0 w-40 h-40 bg-gradient-to-r from-red-400 to-black rounded-tl-[100px]"></div>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-blue-500 text-white p-4 rounded-xl">
+          <h3 class="font-semibold">Vona monds</h3>
+          <p class="text-sm">Sloal feat de img aibst.</p>
+        </div>
+
+        <div class="bg-blue-600 text-white p-4 rounded-xl h-20"></div>
+      </div>
+
+    </div>
+
+    <!-- Tasks -->
+    <div class="grid grid-cols-3 gap-6">
+
+      <!-- Task 1 -->
+      <div class="bg-red-300 p-5 rounded-2xl">
+        <div class="flex justify-between mb-3">
+          <span class="font-semibold">TASK 1</span>
+          <div class="space-x-1">
+            <span class="bg-white w-6 h-6 inline-flex items-center justify-center rounded-full">C</span>
+            <span class="bg-white w-6 h-6 inline-flex items-center justify-center rounded-full">O</span>
+            <span class="bg-white w-6 h-6 inline-flex items-center justify-center rounded-full">O</span>
+          </div>
+        </div>
+
+        <h2 class="font-bold mb-2">Task 1</h2>
+        <p class="text-sm">
+          Feograit sbsoe tins a nmaohing and moltinge dimetent imrellnt rerlndbs
+          eralkn ulimun cobaltntacoos lifoens ant ecbes.
+        </p>
+      </div>
+
+      <!-- Task 2 -->
+      <div class="bg-teal-200 p-5 rounded-2xl">
+        <div class="flex justify-between mb-3">
+          <span class="font-semibold">TASK 2</span>
+          <div class="space-x-1">
+            <span class="bg-white w-6 h-6 inline-flex items-center justify-center rounded-full">C</span>
+            <span class="bg-white w-6 h-6 inline-flex items-center justify-center rounded-full">O</span>
+            <span class="bg-white w-6 h-6 inline-flex items-center justify-center rounded-full">O</span>
+          </div>
+        </div>
+
+        <h2 class="font-bold mb-2">Task 2</h2>
+        <p class="text-sm">
+          Loegra tts hiny oraneheerent aiid and maraptinge dlonim con sonrit dma
+          eralkn ulon edbgires and lobos lifoens ant ecbes.
+        </p>
+      </div>
+
+      <!-- Blue Card -->
+      <div class="bg-blue-600 text-white p-5 rounded-2xl flex items-center justify-center">
+        Prolime monative
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
